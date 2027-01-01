@@ -10,11 +10,10 @@
 
 ## About me
 
-Hi, I'm Rameez 👋 I study at **YOUR UNIVERSITY NAME**, and I build machine learning applications and full-stack web projects.
+Hi, I'm Rameez Akhtar. I study at **University of Layyah**, and I build machine learning applications and full-stack web projects.
 
-- **Focus:** machine learning, backend APIs and web dashboards
-- **Recent work:** a loan eligibility checker with an AI chatbot, and a movie analytics pipeline
-- **Also practising:** data structures in C++
+- **Focus:** Final-year Computer Science student specializing in AI,  machine learning, backend APIs and web dashboards
+- **Recent work:** Bazgar Sangat AI, a loan eligibility checker with an AI chatbot, and a movie analytics pipeline
 
 ## Featured projects
 
